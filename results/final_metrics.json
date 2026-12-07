@@ -1,0 +1,164 @@
+{
+  "selection": {
+    "filter": "median",
+    "method": "kmeans",
+    "model": "extra_trees",
+    "stage": "refined",
+    "threshold": 0.35,
+    "n": 160,
+    "positive_iou": 0.8487196421748401,
+    "positive_dice": 0.9135511367976099,
+    "positive_boundary_f1": 0.615552865221243,
+    "pixel_accuracy": 0.9521006898948304,
+    "image_accuracy": 1.0,
+    "image_f1": 1.0,
+    "false_positive_rate": 0.0,
+    "selection_score": 0.92435982108742
+  },
+  "overall": {
+    "cases": 240,
+    "source_images": 60,
+    "image_accuracy": 0.9125,
+    "image_f1": 0.9195402298850575,
+    "positive_iou": 0.8683403827853032,
+    "positive_dice": 0.9284213713946998,
+    "positive_boundary_f1": 0.6228034292793613,
+    "pixel_accuracy": 0.9305538479152351,
+    "false_positive_rate": 0.175,
+    "confusion_matrix": [
+      [
+        99,
+        21
+      ],
+      [
+        0,
+        120
+      ]
+    ]
+  },
+  "conditions": {
+    "clean": {
+      "cases": 60,
+      "source_images": 60,
+      "image_accuracy": 0.9,
+      "image_f1": 0.9090909090909091,
+      "positive_iou": 0.8675246964136856,
+      "positive_dice": 0.92795449459026,
+      "positive_boundary_f1": 0.6121554662361822,
+      "pixel_accuracy": 0.9278002356818198,
+      "false_positive_rate": 0.2,
+      "confusion_matrix": [
+        [
+          24,
+          6
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    },
+    "gaussian": {
+      "cases": 60,
+      "source_images": 60,
+      "image_accuracy": 0.95,
+      "image_f1": 0.9523809523809523,
+      "positive_iou": 0.8693445616623479,
+      "positive_dice": 0.9289918070081137,
+      "positive_boundary_f1": 0.6419701059319576,
+      "pixel_accuracy": 0.947964553932901,
+      "false_positive_rate": 0.1,
+      "confusion_matrix": [
+        [
+          27,
+          3
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    },
+    "salt_pepper": {
+      "cases": 60,
+      "source_images": 60,
+      "image_accuracy": 0.9,
+      "image_f1": 0.9090909090909091,
+      "positive_iou": 0.8673051050136196,
+      "positive_dice": 0.9278296287691877,
+      "positive_boundary_f1": 0.6109866903925507,
+      "pixel_accuracy": 0.9230427327220441,
+      "false_positive_rate": 0.2,
+      "confusion_matrix": [
+        [
+          24,
+          6
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    },
+    "low_light": {
+      "cases": 60,
+      "source_images": 60,
+      "image_accuracy": 0.9,
+      "image_f1": 0.9090909090909091,
+      "positive_iou": 0.8691871680515603,
+      "positive_dice": 0.9289095552112374,
+      "positive_boundary_f1": 0.6261014545567541,
+      "pixel_accuracy": 0.9234078693241753,
+      "false_positive_rate": 0.2,
+      "confusion_matrix": [
+        [
+          24,
+          6
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    }
+  },
+  "confidence_intervals_95": {
+    "image_accuracy": [
+      0.8458333333333333,
+      0.9708333333333333
+    ],
+    "positive_iou": [
+      0.8465879420563214,
+      0.8873966148539373
+    ],
+    "positive_dice": [
+      0.9156752077352167,
+      0.9395045657886107
+    ]
+  },
+  "confidence_method": "1000 stratified source-level bootstrap replicates; both views and all four variants stay together; not external generalization bounds",
+  "python": "3.12.9",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0"
+  },
+  "code_sha256": {
+    "project.py": "c6fb257f65743b8869843af4f728a92fa6db5d0dc6371e86ae06e0598be61216",
+    "benchmark.py": "7f55613dfc56e6f8768833a7fc013d9e7a9badf59cf64dc8efbb99db5cba088d",
+    "fetch_grainset.py": "c3d90fe469d1fe3d4f6cb881d37c295de8536ec90495b2afbdbfbed8b8522063"
+  },
+  "all_conditions_source_detection": {
+    "correct": 54,
+    "total": 60,
+    "accuracy": 0.9,
+    "exact_binomial_interval_95": [
+      0.7949422632919361,
+      0.962408730891434
+    ],
+    "note": "A success requires all four conditions correct for one source. Binomial interval assumes independent capture groups; it does not cover shared material batches or deployment shift."
+  }
+}

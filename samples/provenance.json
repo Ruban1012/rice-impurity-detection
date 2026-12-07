@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "normal_rice.png",
+    "source_id": "Grainset_rice_2020-03-29-19-26-05_4_p600s",
+    "source_label": "NOR",
+    "source_split": "test",
+    "source_sha256": "5c648ea7d30343b808049b0cd39bb45e88162e7ef1eee77415cc6d9e7945ef71"
+  },
+  {
+    "filename": "impurity.png",
+    "source_id": "Grainset_rice_2020-04-19-13-22-32_4_p600s",
+    "source_label": "IM",
+    "source_split": "test",
+    "source_sha256": "83b21aea914ab7dc254dcf63aa31b7826e4375ffc72ab52581438c06dfa6fd33"
+  }
+]

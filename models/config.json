@@ -1,0 +1,7 @@
+{
+  "filter": "median",
+  "method": "kmeans",
+  "stage": "refined",
+  "threshold": 0.35,
+  "model_sha256": "5f1e37b0b6dc8195c74b424cffe915fb90d810eb351cea546479e5547bd5165e"
+}
